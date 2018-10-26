@@ -1,1 +1,1 @@
-See [here](../../doc/scadformat.md) instead.
+See [here](../doc/scadformat.md) instead.
