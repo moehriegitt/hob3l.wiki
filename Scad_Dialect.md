@@ -22,8 +22,11 @@ Possible float constants:
 ## color(){}
 
 ```
-    color(c,alpha) { ... }
-````
+color(c,alpha) { ... }
+```
 
-  * c: mandatory string || array
-  * alpha: optional 0.0...1.0 = default 1.0
+  * c: mandatory string || array || undefined
+  * alpha: optional 0.0...1.0, default = 1.0
+
+If c==undef, then R,G,B color component are not reset in its children.  The A color component is always set by this modifier.
+
